@@ -228,40 +228,6 @@ An LMS application concept featuring:
 
 ---
 
-## GitHub Activity Graph
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaAli2002&bg_color=0D1117&color=C9D1D9&line=0EA5E9&point=22D3EE&area=true&hide_border=true" />
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=HamzaAli2002&theme=algolia&no-frame=true&no-bg=true&margin-w=8" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HamzaAli2002/HamzaAli2002/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HamzaAli2002/HamzaAli2002/output/github-contribution-grid-snake.svg" />
-<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/HamzaAli2002/HamzaAli2002/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
----
-
 ## Career Interests
 
 - Agentic AI Developer
